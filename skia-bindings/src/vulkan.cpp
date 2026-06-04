@@ -99,6 +99,7 @@ extern "C" void *C_VulkanBackendContext_new(
     context.fGraphicsQueueIndex = graphicsQueueIndex;
     context.fVkExtensions = &extensions;
     context.fGetProc = vkGetProc;
+    context.fMaxAPIVersion = 4206592;
     // Since Skia m147, fMemoryAllocator is required for Vulkan context creation.
     // The binding initializes it here so Rust callers do not need to wire one manually.
     context.fMemoryAllocator = skgpu::VulkanMemoryAllocators::Make(context, skgpu::ThreadSafe::kYes);
